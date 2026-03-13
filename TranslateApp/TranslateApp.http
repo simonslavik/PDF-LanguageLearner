@@ -1,0 +1,6 @@
+@TranslateApp_HostAddress = http://localhost:5063
+
+GET {{TranslateApp_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
